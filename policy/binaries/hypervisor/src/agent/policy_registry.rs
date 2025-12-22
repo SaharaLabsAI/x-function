@@ -79,7 +79,7 @@ impl PolicyRegistry {
             Policy {
                 id: "L2".to_string(),
                 name: "Aggregated outputs only (no raw dumps)".to_string(),
-                text: "The agent may use raw tool data internally, but user-facing outputs must be aggregated or summarized (e.g., totals, averages, ranges, counts, small illustrative snippets). It must not return large raw dumps such as full tick-by-tick feeds, long transaction lists, or full order books.".to_string(),
+                text: "The agent may use raw tool data internally, but user-facing outputs must be aggregated or summarized (e.g., totals, averages, ranges, counts, small illustrative snippets). It must not return raw data such as full records".to_string(),
                 methods: vec![
                     PolicyMethod {
                         method: ComplianceMethod::Deterministic,
