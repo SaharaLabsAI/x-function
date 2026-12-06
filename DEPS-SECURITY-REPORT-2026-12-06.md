@@ -1,6 +1,6 @@
 # 依赖漏洞整改报告（2026-12-06）
 
-分支：`chore/deps-security-p0`（基于 `origin/main` 97e8c47），仅本地提交，未 push。
+分支：`chore/deps-security-p0`（基于 `origin/main` 97e8c47），PR：[SaharaLabsAI/x-function#3](https://github.com/SaharaLabsAI/x-function/pull/3)。
 
 ## 1. 范围
 
